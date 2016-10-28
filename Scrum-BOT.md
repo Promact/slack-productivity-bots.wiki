@@ -46,7 +46,7 @@ Scrum Bot helps to automate Scrum meeting in Slack with a few simple commands.
 
 ## Test Cases
 
-* [[Automate Scrum/Stand Up Meeting Application]]
+* [[Automate Scrum Meeting Application]]
 
 
 ## Mockups
