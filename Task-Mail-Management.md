@@ -23,21 +23,26 @@ The following are the steps for task mail:
      2. How many hours you spent on this task?
         You should answer him time required for the task, it should be number otherwise, will show an error message and ask you to enter hour again.
      3. What is the Status of this task?
-        You should answer should be Inprogress, Completed, and Roadblock otherwise will show error message and ask you to enter status.
+        You should answer should be In progress, Completed, and Roadblock otherwise will show an error message and ask you to enter status.
      4. Mention if any Comment/Roadblock.
         You should answer any comment for the task or roadblock.
      5. Do you want to send your task mail? 
-        Answer should be yes or no otherwise will show error message and ask you to enter either yes or no.
+        The answer should be yes or no otherwise will show an error message and ask you to enter either yes or no.
 If yes then will ask question number 'f' else if no task mail ended for that task.
-Answer should be yes or no otherwise will show error message and ask you to enter either yes or no.
-     6. Are you sure to send mail? After sending email you won't be able to add any task for today.
-        Answer should be yes or no otherwise will show error message and ask you to enter either yes or no.
-If yes then will send an email to team leader and management and the user won’t be able to add anymore task for that day, else if no task mail ended for that task.
+The answer should be yes or no otherwise will show an error message and ask you to enter either yes or no.
+     6. Are you sure to send mail? After sending an email you won't be able to add any task for today.
+        The answer should be yes or no otherwise will show an error message and ask you to enter either yes or no.
+If yes then will send an email to team leader and management and the user won’t be able to add an anymore task for that day, else if no task mail ended for that task.
 5. If someone has completed half of their task mail then DailyTaskMail will not send any email of that day task.
-6. A User must complete all process of task mail to send successfully email of their daily task.
+6. A User must complete all process of task mail to send a successfully email of their daily task.
 
 ## Test Cases
 
+* [[User Login (Promact Oauth)]]
+* [[User Login (Slack)]]
+* [[Add Consumer App]]
+* [[Add Task Mail BOT]]
+* [[Start Task Mail]]
 
 
 ## Final design
