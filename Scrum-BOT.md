@@ -36,18 +36,15 @@ Scrum Bot helps to automate Scrum meeting in Slack with a few simple commands.
 * A member cannot mark himself as on leave.
 * Bots other than the Scrum Bot cannot take part in the scrum meeting.
 
-
-
-
-
-
-
-
-
 ## Test Cases
 
-* [[Automate Scrum Meeting Application]]
-
+* [[User Login (Promact Oauth)]]
+* [[User Login (Slack)]]
+* [[Add Project (Promact Oauth)]]
+* [[Add Scrum BOT]]
+* [[Add Channel in Slack]]
+* [[Start Scrum]]
+* [[Scrum Halt and Scrum Resume]]
 
 ## Mockups
 
