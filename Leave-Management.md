@@ -71,6 +71,16 @@ For leaves balance: /leaves balance
 
 ## Test Cases
 
+* [[User Login (Promact Oauth)]]
+* [[User Login (Slack)]]
+* [[Add Consumer App]]
+* [[Add Leave BOT]]
+* [[Apply Leave]]
+* [[Apply Status]]
+* [[Leave List]]
+* [[Leave Cancel]]
+* [[Leave Balance]]
+* [[Leave Help]]
 
 ## Final design
 
