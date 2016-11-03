@@ -1,0 +1,3 @@
+|                          Action                         |                                                                                    Expected Result                                                                                    |
+|:-------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| 1) To verify check the balance leaves "/leaves balance" | It should allow checking the balance of the leave of individual Team Member and they can see the Causal Leave and Sick Leave of their own. They can't check other Team Members leaves. |
