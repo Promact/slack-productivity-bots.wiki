@@ -6,8 +6,8 @@ Leave Report allows users to view their leave details. They can see all the deta
 
 Users can view their leave details. The view will be rendered depending on user roles.
 
- - Administrators can view leave list of all the employees
- - Team leaders can view the leaves of his team 
+ - Administrator can view leave list of all the employees
+ - Team leaders can view the leave list of his team 
  - Employee can view only his leaves 
  
 For each employee, the list will contain details such as:
