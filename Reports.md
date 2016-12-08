@@ -1,2 +1,2 @@
 * [[Leave Report]]
-* [[Task Mail Reporting]]
+* [[Task Mail Report]]
